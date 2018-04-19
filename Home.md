@@ -1,1 +1,2 @@
-Welcome to the EXPERTPLUS wiki!
+# # #Modification plan de projet
+     Dans le cadre d'un ensemble de dialogue entreprit avec le client depuis la semaine dernière sur le plan de projet où dans le **3.1 Cycle de développement sélectionné**, il est mentionné que la pemière itération se déroulera sur deux (2) semaines et la deuxième sur trois semaines et demie. Nous nous sommes mit d'accord de fusionner la première et la deuxième iteration parce que le client a jugé bon d'avoir beaucoup plus de fonctionnalité dans le cadre du démarrage du projet. De ce fait l'équipe aura à soumettre par devant le client les deux itérations.
