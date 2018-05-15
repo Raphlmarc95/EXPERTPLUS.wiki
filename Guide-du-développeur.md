@@ -25,7 +25,6 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
      .Un outil pour convertir vos fichiers SASS / SCSS en CSS.
      .Fichier HTML de démarrage 
      .Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!)
-     
     -Installer la base de données CLI:
      npm install --global foundation-cli # or sudo npm install --global foundation-cli
     -Ensuite, utilisez pour créer un nouveau projet Foundation
