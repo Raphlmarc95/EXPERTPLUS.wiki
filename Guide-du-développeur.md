@@ -29,8 +29,6 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
      npm install --global foundation-cli # or sudo npm install --global foundation-cli
     -Ensuite, utilisez pour créer un nouveau projet Foundation
      foundation new Biblioplus
-     
-    
 
     Sublime Text 3 (éditeur de texte):
     Ms-Word:
