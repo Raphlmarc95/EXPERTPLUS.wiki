@@ -18,19 +18,21 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
      Après avoir sélectionné "Foundation for Sites", Foundation CLI vous demandera quel modèle vous souhaitez utiliser. 
      Nous avons fait choix de:
     -Modèle de base
-     Recommandé pour les débutants
-     Il comprend
+     Recommandé pour les débutants.
+     Il comprend:
      .Foundation for Sites préconfiguré.
-     .Compilation de Sass 
+     .Compilation de Sass.
      .Un outil pour convertir vos fichiers SASS / SCSS en CSS.
-     .Fichier HTML de démarrage 
-     .Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!)
+     .Fichier HTML de démarrage.
+     .Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!).
     -Installer la base de données CLI:
-     npm install --global foundation-cli # or sudo npm install --global foundation-cli
-    -Ensuite, utilisez pour créer un nouveau projet Foundation
-     foundation new Biblioplus
+     npm install --global foundation-cli # or sudo npm install --global foundation-cli.
+    -Ensuite, utilisez pour créer un nouveau projet Foundation.
+     foundation new Biblioplus.
 
-    Sublime Text 3 (éditeur de texte):
+    Sublime Text 3 (éditeur de texte)
+    La première chose à faire après une nouvelle installation est d’installer le gestionnaire de paquets.
+
     Ms-Word:
     Le robert connecteur(Plug-in Ms office):
     Antidote:
