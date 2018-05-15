@@ -31,7 +31,8 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
      foundation new Biblioplus.
 
     Sublime Text 3 (éditeur de texte)
-    La première chose à faire après une nouvelle installation est d’installer le gestionnaire de paquets.
+
+    
 
     Ms-Word:
     Le robert connecteur(Plug-in Ms office):
