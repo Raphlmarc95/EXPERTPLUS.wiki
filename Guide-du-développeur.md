@@ -31,14 +31,11 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
      foundation new Biblioplus.
 
     Sublime Text 3 (éditeur de texte)
-
-    
-
-    Ms-Word:
+    Ms-Word
     Le robert connecteur(Plug-in Ms office):
-    Antidote:
-    GitHub:
-    Waffle:
+    Antidote
+    GitHub
+    Waffle
     
     N.B: Comme il avait été mentionné dans le plan de projet à cet endroit ci **Tableau 6 – Liste des outils et leur usage**, où l'équipe avait mentionné qu'il opte pour l'utilisation de **Trello** comme logiciel pour la rédaction du carnet de produit. Par conséquent, nous avons fini par faire choix d'un autre outil du nom de **GitHub**, qui pourra nous faciliter de faire le graphique de Sunset.
 
