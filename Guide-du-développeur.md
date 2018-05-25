@@ -44,7 +44,8 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 3. Clique sur **Continue** pour l'amorçage à l'étape suivante de l'installation.
 4. MS-Office installé.
 
-**Le robert connecteur(Plug-in Ms office)**
+**Le Robert Correcteur(Plug-in Ms office)**
+
 
 **Antidote**
 
