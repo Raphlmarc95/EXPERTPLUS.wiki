@@ -2,7 +2,7 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
 
 ### Outils requis pour développer BiblioPlus
     **Codeigniter(Framework PHP)**
-      CodeIgniter est installé en quatre étapes:
+      CodeIgniter est installé en quatre étapes
       1.Décompressez le paquet.
       2.Téléchargez les dossiers et fichiers CodeIgniter sur votre serveur. Normalement, le fichier index.php sera à votre 
         racine.
@@ -31,6 +31,19 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
      foundation new Biblioplus.
 
     Sublime Text 3 (éditeur de texte)
+    -Double-clique sur le fichier d'installation pour lancer Sublime Text Installer.
+    -Cliquez sur Suivant pour passer à l'étape suivante de l'installation. À l'étape suivante, vous pouvez choisir le 
+    répertoire dans lequel vous voulez installer le texte sublime. Le répertoire par défaut pour le texte sublime est le 
+    lecteur local C. Toutefois, si vous souhaitez que le texte sublime soit installé dans un répertoire différent, vous 
+    pouvez spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour 
+    sélectionner un dossier.
+    -Après avoir spécifié le répertoire d'installation, cliquez sur le bouton Suivant pour passer à l'étape suivante de 
+   l'installation.
+    -Laissez la case décochée et cliquez sur Suivant pour passer à l'étape suivante du processus d'installation du texte 
+   sublime.
+    -Sublime Texte  maintenant prêt à installer. Cliquez sur Installer pour commencer à installer Sublime Text 3 
+   localement sur votre ordinateur.
+
     Ms-Word
     Le robert connecteur(Plug-in Ms office):
     Antidote
