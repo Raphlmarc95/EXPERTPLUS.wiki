@@ -36,11 +36,15 @@ Nous avons fait choix de:
 -Selon la puissance de traitement et la mémoire de notre ordinateur, le Sublime Text a prit que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton _Terminer_ pour fermer la fenêtre du programme d'installation.
 -Sublime Text installé sur notre ordinateur.
 
-    Ms-Word
-    Le robert connecteur(Plug-in Ms office):
-    Antidote
-    GitHub
-    Waffle
+**Ms-Word**
+
+**Le robert connecteur(Plug-in Ms office)**
+
+**Antidote**
+
+**GitHub**
+
+**Waffle**
     
     N.B: Comme il avait été mentionné dans le plan de projet à cet endroit ci **Tableau 6 – Liste des outils et leur usage**, où l'équipe avait mentionné qu'il opte pour l'utilisation de **Trello** comme logiciel pour la rédaction du carnet de produit. Par conséquent, nous avons fini par faire choix d'un autre outil du nom de **GitHub**, qui pourra nous faciliter de faire le graphique de Sunset.
 
