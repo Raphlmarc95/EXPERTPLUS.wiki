@@ -43,6 +43,13 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
    sublime.
     -Sublime Texte  maintenant prêt à installer. Cliquez sur Installer pour commencer à installer Sublime Text 3 
    localement sur votre ordinateur.
+    -Selon la puissance de traitement et la mémoire de votre ordinateur, le texte sublime peut prendre quelques secondes à 
+   quelques minutes à installer. Une fois l'installation terminée, cliquez sur le bouton Terminer comme indiqué ci-dessous 
+   pour fermer la fenêtre du programme d'installation.
+   -Sublime Text devrait maintenant avoir été installé sur votre ordinateur. Pour lancer et utiliser votre texte sublime, 
+   appuyez sur la touche Windows, puis utilisez la barre de recherche Windows pour rechercher le lanceur. Tapez texte 
+   sublime dans le champ de saisie de texte comme indiqué ci-dessous. Une fois le lanceur Sublime Text 3 apparu, cliquez 
+   sur le nom pour lancer le texte sublime.
 
     Ms-Word
     Le robert connecteur(Plug-in Ms office):
