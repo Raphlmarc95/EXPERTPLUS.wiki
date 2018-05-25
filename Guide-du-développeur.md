@@ -1,14 +1,14 @@
 Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promotion des auteurs, des oeuvres et des évènements.
 
 # Outils requis pour développer BiblioPlus
-    **Codeigniter(Framework PHP)**
+**Codeigniter(Framework PHP)**
       CodeIgniter est installé en quatre étapes
 1.Décompressez le paquet.
 2.Téléchargez les dossiers et fichiers CodeIgniter sur votre serveur. Normalement, le fichier index.php sera à votre racine.
 3.Ouvrez le fichier application / config / config.php avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage.
 4.Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
       
-    **Foundation CSS + Node**
+**Foundation CSS + Node**
     L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
     Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est:
 Installation avec FOUNDATION CLI
@@ -27,7 +27,7 @@ Nous avons fait choix de:
  -Ensuite, utilisez pour créer un nouveau projet Foundation.
   foundation new Biblioplus.
 
-   ** Sublime Text 3 (éditeur de texte)**
+** Sublime Text 3 (éditeur de texte)**
 -Double-clique sur le fichier d'installation pour lancer Sublime Text Installer.
 -Cliquez sur Suivant pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
 -Après avoir spécifié le répertoire d'installation, on clique sur le bouton Suivant pour passer à l'étape suivante de l'installation.
