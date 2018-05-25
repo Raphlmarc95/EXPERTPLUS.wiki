@@ -1,6 +1,6 @@
 Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promotion des auteurs, des oeuvres et des évènements.
 
-### Outils requis pour développer BiblioPlus
+# Outils requis pour développer BiblioPlus
     **Codeigniter(Framework PHP)**
       CodeIgniter est installé en quatre étapes
 1.Décompressez le paquet.
