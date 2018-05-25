@@ -30,11 +30,11 @@ Nous avons fait choix de:
 
 **Sublime Text 3 (éditeur de texte)**
 1. Double-clique sur le fichier d'installation pour lancer Sublime Text.
-2. Clique sur Suivant pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
-3. Après avoir spécifié le répertoire d'installation, on clique sur le bouton Suivant pour passer à l'étape suivante de l'installation.
-4. On laisse la case décochée, là où est mentionné _Select the additional tasks you would like setup to perform while installing Sublime Text3, then click Next._ et on clique sur _Suivant_ pour passer à l'étape suivante du processus d'installation de Sublime Text.
-5. Sublime Texte  maintenant prêt à installer. On clique sur _Installer_ pour commencer à installer Sublime Text 3 localement sur notre ordinateur.
-6. Selon la puissance de traitement et la mémoire de notre ordinateur, le Sublime Text a prit que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton _Terminer_ pour fermer la fenêtre du programme d'installation.
+2. Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
+3. Après avoir spécifié le répertoire d'installation, on clique sur le bouton **Suivant** pour passer à l'étape suivante de l'installation.
+4. On laisse la case décochée, là où est mentionné **Select the additional tasks you would like setup to perform while installing Sublime Text3, then click Next.** et on clique sur **Suivant** pour passer à l'étape suivante du processus d'installation de Sublime Text.
+5. Sublime Texte  maintenant prêt à installer. On clique sur **Installer** pour commencer à installer Sublime Text 3 localement sur notre ordinateur.
+6. Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
 7. Sublime Text installé.
 
 **Ms-Word**
