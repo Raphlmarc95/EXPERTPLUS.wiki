@@ -9,6 +9,8 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
 4. Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
 
 **Foundation CSS + Node**
+***
+
 L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
 Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est:
 Installation avec FOUNDATION CLI
