@@ -38,6 +38,7 @@ Nous avons fait choix de:
 7. Sublime Text installé.
 
 **Ms-Word**
+
 Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de suite bureautique que l'on doit installer pour trouver MS-Word. Pour installer MS-Office.
 1. Double clique sur le setup MS-Office.
 2. Clique sur **Continue** pour passer à l'étape suivante de l'installation.
