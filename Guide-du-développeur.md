@@ -3,10 +3,10 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
 # Outils requis pour développer BiblioPlus
 **Codeigniter(Framework PHP)**
       CodeIgniter est installé en quatre étapes
-1.Décompressez le paquet.
-2.Téléchargez les dossiers et fichiers CodeIgniter sur votre serveur. Normalement, le fichier index.php sera à votre racine.
-3.Ouvrez le fichier application / config / config.php avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage.
-4.Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
+1. Décompressez le paquet.
+2. Téléchargez les dossiers et fichiers CodeIgniter sur votre serveur. Normalement, le fichier index.php sera à votre racine.
+3. Ouvrez le fichier application / config / config.php avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage.
+4. Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
 
 **Foundation CSS + Node**
 L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
