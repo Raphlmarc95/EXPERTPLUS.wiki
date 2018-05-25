@@ -39,7 +39,9 @@ Bienvenue sur le Wiki de BiblioPlus, une plateforme web pour favoriser la promot
     sélectionner un dossier.
     -Après avoir spécifié le répertoire d'installation, cliquez sur le bouton Suivant pour passer à l'étape suivante de 
    l'installation.
-    -Laissez la case décochée et cliquez sur Suivant pour passer à l'étape suivante du processus d'installation du texte 
+    -Laissez la case décochée, là où est mentionné _Select the additional tasks you would like setup to perform while _
+    _installing Sublime Text3, then click Next._ et cliquez sur Suivant pour passer à l'étape suivante du processus 
+    d'installation du texte 
    sublime.
     -Sublime Texte  maintenant prêt à installer. Cliquez sur Installer pour commencer à installer Sublime Text 3 
    localement sur votre ordinateur.
