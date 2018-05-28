@@ -56,6 +56,12 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 8. Cliquer sur **OK**. Le Robert Correcteur est maintenant installé sur votre ordinateur, mais vous devez vous enregistrer pour pouvoir utiliser votre logiciel (même pour la version de démonstration).
 
 **Antidote9**
+1. Double clique sur le setup d'installation du fichier(patienter pendant l extraction des fichiers). Ca arrive que le logiciel demande de quitter tous les programmes sur votre ordinateur .
+2. Cliquer sur Suivant.
+3. Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case j'accepte cette convention de licence. 
+4. Cliquer sur Suivant. 
+5. Cliquer sur Installer pour lancer l'installation.
+6. 
 
 **GitHub**
 
