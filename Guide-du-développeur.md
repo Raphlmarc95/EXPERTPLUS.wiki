@@ -64,7 +64,8 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 
 **Waffle et GitHub**
 
-Waffle est une solution de gestion de projet légère pour vos dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi de votre travail dans un ou plusieurs référentiels. 
+Waffle est une solution de gestion de projet légère pour les dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi du travail que l'on a à effectuer dans un ou plusieurs référentiels. Dans ce cas, nous n'auront pas a faire de l'installation. Nous aurons juste à créer des comptes pour que nous puissions collaborer sur le projet.
+* D'abord, on prend le lien suivant `github.com` on la dépose sur un onglet dans son navigateur et on lance afin de créer un compte GitHub.
 
 
     
