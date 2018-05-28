@@ -57,8 +57,8 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 
 **Antidote9**
 1. Double clique sur le setup d'installation du fichier(patienter pendant l extraction des fichiers). Le logiciel peut toutefois demander de quitter tous les programmes en cours sur votre ordinateur .
-2. Cliquer sur ** Suivant**.
-3. Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case** j'accepte cette convention de licence**. Cliquer sur **Suivant**. 
+2. Cliquer sur **Suivant**.
+3. Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case **j'accepte cette convention de licence**. Cliquer sur **Suivant**. 
 4. Cliquer sur **Installer** pour lancer l'installation (patienter pendant que l'amorçage s'effectue).
 5. Lorsque l'installation des connecteurs est terminée, cliquez sur **Quitter**.
 
