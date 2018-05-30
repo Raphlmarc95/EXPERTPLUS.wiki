@@ -67,18 +67,17 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 Waffle est une solution de gestion de projet légère pour les dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi du travail que l'on a à effectuer dans un ou plusieurs référentiels. Dans ce cas, nous n'auront pas a faire de l'installation. Nous aurons juste à créer des comptes pour que nous puissions collaborer sur le projet.
 * Étape 1: Créer un compte GitHub.
 
-1. Allez sur GitHub.com et cliquez sur s'inscrire pour commencer.
-2. 
+1. Allez sur GitHub.com et cliquez sur s'inscrire pour commencer. 
 
 * [Étape 2: Connectez-vous à Waffle.io ].
 1. Accédez à Waffle.io et cliquez sur "S'inscrire" ou "Commencer".
-2. Choix pour un référentiel public.
-3. Ainsi, on peut créer un nouveau projet.
+
+* Choix pour d'un référentiel public.
+Ainsi, on peut créer un nouveau projet.
 * On clique sur "Créer un projet" pour créer un nouveau tableau gaufré ou ajouter un nouveau dépôt dans GitHub.
 * Ensuite, on sélectionne le compte pour lequel on souhaite créer un tableau à l'aide du menu déroulant à gauche.
 * Une fois que le référentiel apparait, et que l'on veut transformer en une gaufre, on clique sur le** titre** puis sur **Continuer**.
 . Le projet sera créé et tous les problèmes(issues) ouverts et les demandes d'extraction seront importés.
-
 
     
     N.B: Comme il avait été mentionné dans le plan de projet à cet endroit ci **Tableau 6 – Liste des outils et leur usage**, où l'équipe avait mentionné qu'il opte pour l'utilisation de **T
