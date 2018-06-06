@@ -1,6 +1,6 @@
 Bienvenue sur le Wiki de Biblioplus, une plateforme web pour favoriser la promotion des auteurs, des oeuvres et des évènements.
 
-[Outils requis](https://github.com/Ralphmarc95/EXPERTPLUS/wiki/Outils-requis)
+[Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis)
 
 Procédure de test de l'application web?
 Le test en termes simples a pour mission de vérifier la présence de bogues potentiels dans l'application Web avant qu'elle soit exécutée en direct ou avant que le code ne soit déplacé dans l'environnement de production.
