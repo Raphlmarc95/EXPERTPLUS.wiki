@@ -60,12 +60,12 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 4. Cliquer sur **Installer** pour lancer l'installation (patienter pendant que l'amorçage s'effectue).
 5. Lorsque l'installation des connecteurs est terminée, cliquez sur **Quitter**.
 
-## Waffle et GitHub [^note-no-1]
-Waffle est une solution de gestion de projet légère pour les dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi du travail que l'on a à effectuer dans un ou plusieurs référentiels. Dans ce cas, nous n'auront pas a faire de l'installation. Nous aurons juste à créer des comptes pour que nous puissions collaborer sur le projet.
+## Waffle et GitHub
+Waffle est une solution de gestion de projet légère pour les dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi du travail que l'on a à effectuer dans un ou plusieurs référentiels. Dans ce cas, nous n'auront pas a faire de l'installation. Nous aurons juste à créer des comptes pour que nous puissions collaborer sur le projet (voir note plus bas).
 
 1. Créer un compte GitHub
    - Allez sur [GitHub](https://github.com) et cliquez sur s'inscrire pour commencer. 
-
+(les étapes qui suivent sont inadéquates... à tester et corriger)
 * [Étape 2: Connectez-vous à Waffle.io ].
 
 Accédez à Waffle.io et cliquez sur "S'inscrire" ou "Commencer".
@@ -78,4 +78,4 @@ Ainsi, on peut créer un nouveau projet.
 . Le projet sera créé et tous les problèmes(issues) ouverts et les demandes d'extraction seront importés.
 
     
-[^note-no-1]! Comme il avait été mentionné dans le plan de projet à cet endroit ci **Tableau 6 – Liste des outils et leur usage**, où l'équipe avait mentionné qu'il opte pour l'utilisation de **TRELLO**. Au final, nous avons eu a faire choix pour **Waffle et Github** qui selon nos aspirations peut nous faciliter dans le graphique de **Sunset**.
+Note: Comme il avait été mentionné dans le Tableau 6 du plan de projet (Liste des outils et leur usage), l'équipe avait mentionné qu'elle optait pour l'utilisation de **TRELLO**. Au final, nous avons décidé d'utiliser **Waffle et Github** qui, selon nos aspirations, peut nous faciliter la tâche dans le graphique de **Sunset**.
