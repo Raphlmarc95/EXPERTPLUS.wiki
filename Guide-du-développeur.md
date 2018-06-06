@@ -124,8 +124,8 @@ Testez le contenu :
 La base de données est un composant essentiel de l'application web.
 1. Teste si des erreurs sont affichées lors de l'exécution de requêtes.
 2. L'intégrité des données est maintenue lors de la création, de la mise à jour ou de la suppression des données dans la base de données.
-*************************************3. Vérifiez le temps de réponse des requêtes et affinez-les si nécessaire.
-4. Les données de test extraites de votre base de données sont affichées avec précision dans votre application Web.*************************************************
+3. Vérifiez le temps de réponse des requêtes et affinez-les si nécessaire.**Analyse en cours**
+4. Les données de test extraites de votre base de données sont affichées avec précision dans votre application Web.**Analyse en cours**
 
 * Tests de compatibilité.
 
