@@ -39,7 +39,7 @@ Nous avons fa* it choix de:
 * Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
 * Sublime Text installé.
 
-## Ms-Word
+## Microsoft Office Word 2010
 
 Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de suite bureautique que l'on doit installer pour trouver MS-Word. Pour installer MS-Office.
 * Double clique sur le setup MS-Office.
