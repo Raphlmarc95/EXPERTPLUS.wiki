@@ -1,7 +1,7 @@
 # Outils requis pour développer Biblioplus
 Les outils mentionnés dans cette page ont tous été  installés et configurés afin de développer le site Biblioplu: [Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis):
 
-## Codeigniter v3
+## Codeigniter v3.3.7
 Codeigniter est installé en cinq étapes:
 * Télécharger le paquet d'installation du site de [CodeIgniter](https://codeigniter.com/download)
 * Décompressez le paquet.
@@ -9,7 +9,7 @@ Codeigniter est installé en cinq étapes:
 * Ouvrez le fichier application / config / config.php avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage.
 * Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
 
-## Foundation CSS + Node
+## Foundation v6 CSS + Node v9 
 L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
 Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est * la suivante:
 * D'abord, se rendre sur [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup).
