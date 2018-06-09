@@ -46,7 +46,7 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 * MS-Office installé.
 
 ## Le Robert Correcteur (Plug-in Ms office)
-* Télécharger le paquet d'installation du site de [Robert-correcteur] (http://robert-correcteur.lerobert.com).
+* Télécharger le paquet d'installation du site de [Robert-correcteur](http://robert-correcteur.lerobert.com).
 * Ouvrez le dossier **LRC_Win**.
 * Double-clique sur **LeRobertCorrecteur.exe** pour démarrer l’installation.
 * Cliquer sur **Suivant** pour passer à l'étape suivante de l'installation.
