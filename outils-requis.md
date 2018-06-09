@@ -71,7 +71,7 @@ Waffle est une solution de gestion de projet légère pour les dépôts GitHub. 
    - Allez sur [GitHub](https://github.com) et cliquez sur s'inscrire pour commencer. 
 (les étapes qui suivent sont inadéquates... à tester et corriger)
 * [Étape 2: Connectez-vous à Waffle.io ].
-
+   - Allez sur [waffle](https://waffle.io).
 Accédez à Waffle.io et cliquez sur "S'inscrire" ou "Commencer".
 
 * Choix pour d'un référentiel public.
