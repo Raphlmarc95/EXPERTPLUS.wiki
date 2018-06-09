@@ -1,7 +1,7 @@
 # Outils requis pour développer Biblioplus
 Les outils mentionnés dans cette page ont tous été  installés et configurés afin de développer le site Biblioplu: [Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis):
 
-## Codeigniter(Framework PHP)
+## Codeigniter v3
 Codeigniter est installé en cinq étapes:
 * Télécharger le paquet d'installation du site de [CodeIgniter](https://codeigniter.com/download)
 * Décompressez le paquet.
