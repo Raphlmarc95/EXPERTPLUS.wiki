@@ -1,5 +1,5 @@
 # Outils requis pour développer Biblioplus
-Les outils mentionnés dans cette page ont été tous installés et configurés afin de développer le site Biblioplus.[Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis):
+Les outils mentionnés dans cette page ont tous été  installés et configurés afin de développer le site Biblioplu: [Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis):
 
 ## Codeigniter(Framework PHP)
 Codeigniter est installé en cinq étapes:
