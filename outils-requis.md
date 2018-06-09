@@ -57,6 +57,7 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 * Cliquer sur **OK**. Le Robert Correcteur est maintenant installé sur votre ordinateur, mais vous devez vous enregistrer pour pouvoir utiliser votre logiciel (même pour la version de démonstration).
 
 ## Antidote v9
+* Télécharger le paquet d'installation du site de [Antidote v9] https://www.antidote.info/fr/antidote.
 * Double clique sur le setup d'installation du fichier(patienter pendant l extraction des fichiers). Le logiciel peut toutefois demander de quitter tous les programmes en cours sur votre ordinateur .
 * Cliquer sur **Suivant**.
 * Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case **j'accepte cette convention de licence**. Cliquer sur **Suivant**. 
