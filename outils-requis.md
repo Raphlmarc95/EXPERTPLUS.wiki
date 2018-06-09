@@ -81,5 +81,6 @@ Ainsi, on peut créer un nouveau projet.
 * Une fois que le référentiel apparait, et que l'on veut transformer en une gaufre, on clique sur le** titre** puis sur **Continuer**.
 . Le projet sera créé et tous les problèmes(issues) ouverts et les demandes d'extraction seront importés.
 
+[Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis): Les outils mentionnés dans cette page doivent tous être installés et/ou configurés afin qu'un nouveau membre de l'équipe puissent faire évoluer BiblioPlus.
     
 Note: Comme il avait été mentionné dans le Tableau 6 du plan de projet (Liste des outils et leur usage), l'équipe avait mentionné qu'elle optait pour l'utilisation de **TRELLO**. Au final, nous avons décidé d'utiliser **Waffle et Github** qui, selon nos aspirations, peut nous faciliter la tâche dans le graphique de **Sunset**.
