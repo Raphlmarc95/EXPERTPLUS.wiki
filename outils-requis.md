@@ -9,8 +9,9 @@ Codeigniter est installé en cinq étapes:
 
 ## Foundation CSS + Node
 L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
-Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est:
-Installation avec FOUNDATION CLI
+Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est la suivante:
+* D'abord, se rendre sur [https://foundation.zurb.com/sites/docs/installation.html#manual-setup].
+Installation avec FOUNDATION CLI.
 Après avoir sélectionné "Foundation for Sites", Foundation CLI vous demandera quel modèle vous souhaitez utiliser. 
 Nous avons fait choix de:
 * Modèle de base
