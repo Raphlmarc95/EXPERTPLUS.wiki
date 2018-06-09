@@ -1,70 +1,70 @@
 # Outils requis pour développer Biblioplus
 ## Codeigniter(Framework PHP)
 Codeigniter est installé en cinq étapes:
-1. Télécharger le paquet d'installation du site de [CodeIgniter](https://codeigniter.com/download)
-1. Décompressez le paquet.
-1. Téléchargez les dossiers et fichiers CodeIgniter sur votre serveur. Normalement, le fichier index.php sera à votre racine.
-1. Ouvrez le fichier application / config / config.php avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage.
-1. Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
+* Télécharger le paquet d'installation du site de [CodeIgniter](https://codeigniter.com/download)
+* Décompressez le paquet.
+* Téléchargez les dossiers et fichiers CodeIgniter sur votre serveur. Normalement, le fichier index.php sera à votre racine.
+* Ouvrez le fichier application / config / config.php avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage.
+* Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
 
 ## Foundation CSS + Node
 L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
-Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est la suivante:
+Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est * la suivante:
 * D'abord, se rendre sur [https://foundation.zurb.com/sites/docs/installation.html#manual-setup].
 Installation avec FOUNDATION CLI.
 Après avoir sélectionné "Foundation for Sites", Foundation CLI vous demandera quel modèle vous souhaitez utiliser. 
-Nous avons fait choix de:
+Nous avons fa* it choix de:
 * Modèle de base
  Recommandé pour les débutants.
- Il comprend:
-* Foundation for Sites préconfiguré.
-* Compilation de Sass.
-* Un outil pour convertir vos fichiers SASS / SCSS en CSS.
-* Fichier HTML de démarrage.
+ * Il comprend:
+* Foundation for Sites p* réconfiguré.
+* Compilat* ion de Sass.
+* Un outil pour convertir vos fichiers SASS / * SCSS en CSS.
+* Fichier HTML d* e démarrage.
 * Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!).
-* Installer la base de données CLI:
+*Installer la base de données CLI:
  npm install --global foundation-cli # or sudo npm install --global foundation-cli.
 * Ensuite, utilisez pour créer un nouveau projet Foundation.
   foundation new Biblioplus.
 
 ## Sublime Text 3 (éditeur de texte)
-1. Double-clique sur le fichier d'installation pour lancer Sublime Text.
-2. Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
-3. Après avoir spécifié le répertoire d'installation, on clique sur le bouton **Suivant** pour passer à l'étape suivante de l'installation.
-4. On laisse la case décochée, là où est mentionné **Select the additional tasks you would like setup to perform while installing Sublime Text3, then click Next.** et on clique sur **Suivant** pour passer à l'étape suivante du processus d'installation de Sublime Text.
-5. Sublime Texte  maintenant prêt à installer. On clique sur **Installer** pour commencer à installer Sublime Text 3 localement sur notre ordinateur.
-6. Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
-7. Sublime Text installé.
+* Double-clique sur le fichier d'installation pour lancer Sublime Text.
+* Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
+* Après avoir spécifié le répertoire d'installation, on clique sur le bouton **Suivant** pour passer à l'étape suivante de l'installation.
+* On laisse la case décochée, là où est mentionné **Select the additional tasks you would like setup to perform while installing Sublime Text3, then click Next.** et on clique sur **Suivant** pour passer à l'étape suivante du processus d'installation de Sublime Text.
+* Sublime Texte  maintenant prêt à installer. On clique sur **Installer** pour commencer à installer Sublime Text 3 localement sur notre ordinateur.
+* Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
+* Sublime Text installé.
 
 ## Ms-Word
 
 Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de suite bureautique que l'on doit installer pour trouver MS-Word. Pour installer MS-Office.
-1. Double clique sur le setup MS-Office.
-2. Clique sur **Continue** pour passer à l'étape suivante de l'installation.
-3. Clique sur **Continue** pour l'amorçage à l'étape suivante de l'installation.
-4. MS-Office installé.
+* Double clique sur le setup MS-Office.
+* Clique sur **Continue** pour passer à l'étape suivante de l'installation.
+* Clique sur **Continue** pour l'amorçage à l'étape suivante de l'installation.
+* MS-Office installé.
 
 ## Le Robert Correcteur (Plug-in Ms office)
-1. Ouvrez le dossier **LRC_Win**.
-2. Double-clique sur **LeRobertCorrecteur.exe** pour démarrer l’installation.
-3. Cliquer sur **Suivant** pour passer à l'étape suivante de l'installation.
-4. Cocher la case « J’accepte les termes du contrat de licence » et clique sur **Suivant** .
-5. Cliquer sur **Installer**.
-6. Cliquer sur **installer**.
-7. Cliquer sur **Terminer** .
-8. Cliquer sur **OK**. Le Robert Correcteur est maintenant installé sur votre ordinateur, mais vous devez vous enregistrer pour pouvoir utiliser votre logiciel (même pour la version de démonstration).
+* Ouvrez le dossier **LRC_Win**.
+* Double-clique sur **LeRobertCorrecteur.exe** pour démarrer l’installation.
+* Cliquer sur **Suivant** pour passer à l'étape suivante de l'installation.
+* Cocher la case « J’accepte les termes du contrat de licence » et clique sur **Suivant** .
+* Cliquer sur **Installer**.
+* Cliquer sur **installer**.
+* Cliquer sur **Terminer** .
+* Cliquer sur **OK**. Le Robert Correcteur est maintenant installé sur votre ordinateur, mais vous devez vous enregistrer pour pouvoir utiliser votre logiciel (même pour la version de démonstration).
 
 ## Antidote v9
-1. Double clique sur le setup d'installation du fichier(patienter pendant l extraction des fichiers). Le logiciel peut toutefois demander de quitter tous les programmes en cours sur votre ordinateur .
-2. Cliquer sur **Suivant**.
-3. Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case **j'accepte cette convention de licence**. Cliquer sur **Suivant**. 
-4. Cliquer sur **Installer** pour lancer l'installation (patienter pendant que l'amorçage s'effectue).
-5. Lorsque l'installation des connecteurs est terminée, cliquez sur **Quitter**.
+* Double clique sur le setup d'installation du fichier(patienter pendant l extraction des fichiers). Le logiciel peut toutefois demander de quitter tous les programmes en cours sur votre ordinateur .
+* Cliquer sur **Suivant**.
+* Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case **j'accepte cette convention de licence**. Cliquer sur **Suivant**. 
+* Cliquer sur **Installer** pour lancer l'installation (patienter pendant que l'amorçage s'effectue).
+* Lorsque l'installation des connecteurs est terminée, cliquez sur **Quitter**.
 
 ## Waffle et GitHub
 Waffle est une solution de gestion de projet légère pour les dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi du travail que l'on a à effectuer dans un ou plusieurs référentiels. Dans ce cas, nous n'auront pas a faire de l'installation. Nous aurons juste à créer des comptes pour que nous puissions collaborer sur le projet (voir note plus bas).
 
-1. Créer un compte GitHub
+* Créer un compte GitHub
    - Allez sur [GitHub](https://github.com) et cliquez sur s'inscrire pour commencer. 
 (les étapes qui suivent sont inadéquates... à tester et corriger)
 * [Étape 2: Connectez-vous à Waffle.io ].
