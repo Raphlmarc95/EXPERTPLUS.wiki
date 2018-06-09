@@ -29,7 +29,7 @@ Nous avons fa* it choix de:
 * Ensuite, utilisez pour créer un nouveau projet Foundation.
   foundation new Biblioplus.
 
-## Sublime Text 3 (éditeur de texte)
+## Sublime Text v3
 * Télécharger le paquet d'installation du site de [SublimeText v3](https://www.sublimetext.com/3).
 * Double-clique sur le fichier d'installation pour lancer Sublime Text.
 * Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
