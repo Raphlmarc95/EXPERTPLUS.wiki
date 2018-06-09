@@ -7,15 +7,15 @@ Ainsi, pour s'assurer de la bonne marche de l'application web, ces principaux te
 *  Test de fonctionnalité:
 
 Testez tous les liens dans Biblioplus pour voir s'ils fonctionnent correctement.
-1. Liens sortants ou externes.
-2. Liens internes.
-3. Liens MailTo.
+* Liens sortants ou externes.
+* Liens internes.
+* Liens MailTo.
 
 Verifier si les formulaires de test fonctionnent comme prévu. Cela comprendra ...
-1. Les contrôles de script sur le formulaire fonctionnent comme prévu. Par exemple, si un utilisateur ne remplit pas un champ obligatoire où un exemple de message de notification lui specifiera "Le champs nom est requis" si l'utilisateur ne remplit pas le champ nom, ainsi que pour les autres, des messages de notifications de Biblioplus lors des principaux transactions sur le site.
-2. Les valeurs par défaut sont renseignées
-3. Une fois soumises, les données contenues dans les formulaires sont soumises à une base de données en ligne ou sont liées à une adresse e-mail active.
-4. Les formulaires sont formatés de manière optimale pour une meilleure lisibilité.
+* Les contrôles de script sur le formulaire fonctionnent comme prévu. Par exemple, si un utilisateur ne remplit pas un champ obligatoire où un exemple de message de notification lui specifiera "Le champs nom est requis" si l'utilisateur ne remplit pas le champ nom, ainsi que pour les autres, des messages de notifications de Biblioplus lors des principaux transactions sur le site.
+* Les valeurs par défaut sont renseignées
+* Une fois soumises, les données contenues dans les formulaires sont soumises à une base de données en ligne ou sont liées à une adresse e-mail active.
+* Les formulaires sont formatés de manière optimale pour une meilleure lisibilité.
 
 Testez HTML et CSS pour s'assurer que les moteurs de recherche peuvent facilement explorer le site. Cela inclura
 1. Vérification des erreurs de syntaxe.
