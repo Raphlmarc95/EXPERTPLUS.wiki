@@ -42,7 +42,7 @@ Utiliser à la place d’un IDE pour organiser les codes.
 * Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
 * Sublime Text installé.
 
-## Microsoft Office Word 2010 
+## Microsoft Office  2010  (Word, Excel)
 Pour les traitements de texte.
 
 Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de suite bureautique que l'on doit installer pour trouver MS-Word. Pour installer MS-Office.
