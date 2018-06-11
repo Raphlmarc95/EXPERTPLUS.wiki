@@ -2,6 +2,7 @@
 Les outils mentionnés dans cette page ont tous été  installés et configurés afin de développer le site Biblioplu: [Outils requis](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/outils-requis):
 
 ## Codeigniter v3.3.7
+Pour mettre en place la partie Back End.
 Codeigniter est installé en cinq étapes:
 * Télécharger le paquet d'installation du site de [CodeIgniter](https://codeigniter.com/download)
 * Décompressez le paquet.
@@ -10,6 +11,7 @@ Codeigniter est installé en cinq étapes:
 * Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier application / config / database.php avec un éditeur de texte et définissez les paramètres de votre base de données.
 
 ## Foundation v6 CSS + Node v9 
+Pour mettre en place la partie Front End.
 L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle.
 Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est * la suivante:
 * D'abord, se rendre sur [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup).
@@ -29,7 +31,8 @@ Nous avons fa* it choix de:
 * Ensuite, utilisez pour créer un nouveau projet Foundation.
   foundation new Biblioplus.
 
-## Sublime Text v3
+## Sublime Text v3 
+Utiliser à la place d’un IDE pour organiser les codes.
 * Télécharger le paquet d'installation du site de [SublimeText v3](https://www.sublimetext.com/3).
 * Double-clique sur le fichier d'installation pour lancer Sublime Text.
 * Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
@@ -39,7 +42,8 @@ Nous avons fa* it choix de:
 * Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
 * Sublime Text installé.
 
-## Microsoft Office Word 2010
+## Microsoft Office Word 2010 
+Pour les traitements de texte.
 
 Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de suite bureautique que l'on doit installer pour trouver MS-Word. Pour installer MS-Office.
 * Double clique sur le setup MS-Office.
@@ -47,7 +51,8 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 * Clique sur **Continue** pour l'amorçage à l'étape suivante de l'installation.
 * MS-Office installé.
 
-## Le Robert Correcteur (Plug-in Ms office)
+## Le Robert Correcteur (Plug-in Ms office) 
+Logiciel de traitement de texte utilisé pour réviser, corrige et analyse les documents (orthographe, grammaire et expression).
 * Télécharger le paquet d'installation du site de [Robert-correcteur](http://robert-correcteur.lerobert.com).
 * Ouvrez le dossier **LRC_Win**.
 * Double-clique sur **LeRobertCorrecteur.exe** pour démarrer l’installation.
@@ -58,7 +63,8 @@ Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de 
 * Cliquer sur **Terminer** .
 * Cliquer sur **OK**. Le Robert Correcteur est maintenant installé sur votre ordinateur, mais vous devez vous enregistrer pour pouvoir utiliser votre logiciel (même pour la version de démonstration).
 
-## Antidote v9
+## Antidote v9 
+Logiciel de traitement de texte utilisé pour réviser, corriger et analyser les documents (orthographe, grammaire et expression.
 * Télécharger le paquet d'installation du site de [Antidote v9](https://www.antidote.info/fr/antidote).
 * Double clique sur le setup d'installation du fichier(patienter pendant l extraction des fichiers). Le logiciel peut toutefois demander de quitter tous les programmes en cours sur votre ordinateur .
 * Cliquer sur **Suivant**.
