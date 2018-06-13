@@ -5,5 +5,6 @@ GitHub est un outil gratuit pour héberger du code open source. Pour créer un c
 * Communiquer avec d'autres développeurs et signaler des problèmes de code en déclarant des **issues**.
 * Partager des morceaux de code en ligne à l'aide de **gists**.
 * Proposer des modifications de code à d'autres repos en faisant des **pull requests**.
-* Et même récupérer du code depuis un autre repository. 
+* Et même récupérer du code depuis un autre repository.
+1. 
 
