@@ -3,5 +3,5 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 
 | Outil | Version | Usage | Téléchargement ou emplacement | Documentation | Procédure et paramètres d'installation | Autres informations pertinentes |
 |:-----------|:------:|:-------------------|:--------------------------|:----------------|:----------------------|:-------------|
-| GitHub | s/o | Gestionnaire de source et dépôts de la documentation | ![Lien](https://github.com/Raphlmarc95/EXPERTPLUS) | -- | Procédure ... | |
+| GitHub | s/o | Gestionnaire de source et dépôts de la documentation | [Lien](https://github.com/Raphlmarc95/EXPERTPLUS) | -- | Procédure ... | |
 
