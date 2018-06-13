@@ -1,21 +1,19 @@
 Bienvenue sur le Wiki de Biblioplus, une plateforme web pour favoriser la promotion des auteurs, des oeuvres et des évènements.
 
-Procédure de test de l'application web?
+## Procédure de test de l'application web
 Le test en termes simples a pour mission de vérifier la présence de bogues potentiels dans l'application Web avant qu'elle soit exécutée en direct ou avant que le code ne soit déplacé dans l'environnement de production.
 Ainsi, pour s'assurer de la bonne marche de l'application web, ces principaux tests s'effectuent.
 
-*  Test de fonctionnalité:
-
-Testez tous les liens dans Biblioplus pour voir s'ils fonctionnent correctement.
-* Liens sortants ou externes.
-* Liens internes.
-* Liens MailTo.
+- Test de fonctionnalité: Testez tous les liens dans BiblioPlus pour voir s'ils fonctionnent correctement.
+- Liens sortants ou externes.
+- Liens internes.
+- Liens MailTo.
 
 Verifier si les formulaires de test fonctionnent comme prévu. Cela comprendra ...
-* Les contrôles de script sur le formulaire fonctionnent comme prévu. Par exemple, si un utilisateur ne remplit pas un champ obligatoire où un exemple de message de notification lui specifiera "Le champs nom est requis" si l'utilisateur ne remplit pas le champ nom, ainsi que pour les autres, des messages de notifications de Biblioplus lors des principaux transactions sur le site.
-* Les valeurs par défaut sont renseignées
-* Une fois soumises, les données contenues dans les formulaires sont soumises à une base de données en ligne ou sont liées à une adresse e-mail active.
-* Les formulaires sont formatés de manière optimale pour une meilleure lisibilité.
+- Les contrôles de script sur le formulaire fonctionnent comme prévu. Par exemple, si un utilisateur ne remplit pas un champ obligatoire où un exemple de message de notification lui spécifiera "Le champs <nom> est requis" si l'utilisateur ne remplit pas le champ nom, ainsi que pour les autres, des messages de notifications de BiblioPlus lors des principaux transactions sur le site.
+- Les valeurs par défaut sont renseignées
+- Une fois soumises, les données contenues dans les formulaires sont soumises à une base de données en ligne ou sont liées à une adresse e-mail active.
+- Les formulaires sont formatés de manière optimale pour une meilleure lisibilité.
 
 Testez HTML et CSS pour s'assurer que les moteurs de recherche peuvent facilement explorer le site. Cela inclura
 1. Vérification des erreurs de syntaxe.
