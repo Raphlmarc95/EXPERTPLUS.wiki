@@ -8,6 +8,6 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 | Codeigniter | 3.3.7 | Pour mettre en place la partie Back-end |
 | Foundation, v6 CSS + Node v9 | | Pour mettre en place la partie Font-end |
 | Sublime Text | v3 | Utiliser a la place d'un IDE pour organiser les codes |
-| Microsoft Office  2010  (Word, Excel) | Pour les traitements de textes |
+| Microsoft Office  2010  (Word, Excel) | | Pour les traitements de textes |
 |Le Robert Correcteur | | (Plug-in Ms office) Logiciel de traitement de texte utiliser pour reviser, corriger et analyser les documents (orthographes, grammaires et expressions) | 
 | Antidote | 9 | Logiciel de traitement de texte utiliser pour reviser,corriger et analyser les documents (orthographes,  grammaires et expressions) |
