@@ -11,7 +11,7 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 1. Créer une base de donnée appeller biblioplus.
 1. Dans phpmyadmin importer le fichier biblioplus.sql dans la base de donnée biblioplus.
 1. Allez dans le dossier app/config puis editer le fichier database.php
-	_Modifier le password, le username et le database_.
+	 * _Modifier le password, le username et le database_.
 1. Dans votre navigateur tapez http://localhost/gitbiblioplus/public_html/ 
 
 Après avoir apporté une modification quelconque  dans le projet 
