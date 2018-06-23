@@ -15,7 +15,9 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 4- Dans votre navigateur tapez http://localhost/gitbiblioplus/public_html/ 
 
 
-
+| Manipulations | Explications | 
+|:-----------|:------:|
+| GitHub | s/o | Gestionnaire de source et dépôts de la documentation | [GitHub](https://github.com/Raphlmarc95/EXPERTPLUS) | Procédure ... | [Documentation sur Github](https://guides.github.com/activities/hello-world/) | |
  
 Apres avoir apporté une modification quelconque  dans le projet 
 Aller dans le terminal git sur le projet tapez :
