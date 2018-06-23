@@ -17,7 +17,7 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 
 
  
-Apres avoir aporte une modification quelconque  dans le projet 
+Apres avoir apporté une modification quelconque  dans le projet 
 Aller dans le terminal git sur le projet tapez :
 
   # pour ajouter les modification dans le depot local 
