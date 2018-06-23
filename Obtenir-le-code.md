@@ -8,11 +8,11 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 
 **Une fois le projet cloner**
 
-1- Créer une base de donnée appeller biblioplus.
-2- Dans phpmyadmin importer le fichier biblioplus.sql dans la base de donnée biblioplus.
-3- Allez dans le dossier app/config puis editer le fichier database.php
+1. Créer une base de donnée appeller biblioplus.
+1. Dans phpmyadmin importer le fichier biblioplus.sql dans la base de donnée biblioplus.
+1. Allez dans le dossier app/config puis editer le fichier database.php
 	- Modifier le password, le username et le database.
-4- Dans votre navigateur tapez http://localhost/gitbiblioplus/public_html/ 
+1. Dans votre navigateur tapez http://localhost/gitbiblioplus/public_html/ 
 
 Après avoir apporté une modification quelconque  dans le projet 
 Aller dans le terminal git sur le projet tapez :
