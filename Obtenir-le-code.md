@@ -21,7 +21,6 @@ Aller dans le terminal git sur le projet tapez :
 |:-----------|:------:|
 | git add * | Pour ajouter les modification dans le dépot local |  
 | git commit -m"message de mise a jour" | Pour valider les modification dans le dépot local |
-| | Pour partager le projet avec les autres développeurs |
 | git push origin master | Pousser le projet sur le web |
 | git pull | Pour obtenir les modifications des autres developpeurs |
   	
