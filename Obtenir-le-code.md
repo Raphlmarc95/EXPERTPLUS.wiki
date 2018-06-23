@@ -2,7 +2,7 @@
 Cette section est dédiée à toute personne destinée à participer(contribuer) à l'évolution de l'application web Biblioplus.
 
 * Attendre que l'administrateur lui envoie un mail d'invitaion à collaborer sur le projet.
-* Une fois recue, accepter l'invitation où la déclinée.(Si toutefois la personne n'a pas de compte, il n'a qu'à suivre ces étapes mises en places par Biblioplus pour se faire aider à se créer un compte dans l'environnement de développement [Github](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Environnement-de-developpement)  
+* Une fois recue, accepter l'invitation où la déclinée.(Si toutefois la personne n'a pas de compte, il n'a qu'à suivre ces étapes mises en places par Biblioplus pour se faire aider à se créer un compte dans l'environnement de développement [Environnement de Developpement](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Environnement-de-developpement)  
 
 ## Une fois le projet clone 
 1- Créer une base de données appeller biblioplus
