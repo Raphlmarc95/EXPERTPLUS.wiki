@@ -24,7 +24,7 @@ Aller dans le terminal git sur le projet tapez :
 | git push origin master | Pousser le projet sur le web |
 | git pull | Pour obtenir les modifications des autres developpeurs |
   	
-Note: _Il faut toujours tenir compte des mise a jour des collaborateurs avant de travailler sur le projet en local_
+Note: _Il faut toujours tenir compte des mises à jour des collaborateurs avant de travailler sur le projet en local_
   _c'est à dire faire un "git pull" avant de commencer_.
 
 
