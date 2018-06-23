@@ -6,7 +6,7 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 * Maintenant, se rendre sur ce placement [Github code](https://github.com/Raphlmarc95/EXPERTPLUS).
 * Prendre le lien dans **clone or download** pour le cloner dans le consol github. (D'abord, il faut commencer par telecharger le consol [github](https://desktop.github.com).
 
-## Une fois le projet cloner
+**Une fois le projet cloner**
 1- Créer une base de donnée appeller biblioplus.
 2- Dans phpmyadmin importer le fichier biblioplus.sql dans la base de donnée biblioplus.
 3- Allez dans le dossier app/config puis editer le fichier database.php
@@ -14,29 +14,18 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 
 4- Dans votre navigateur tapez http://localhost/gitbiblioplus/public_html/ 
 
-
-| Manipulations | Explications | 
-|:-----------|:------:|
-| GitHub | s/o | Gestionnaire de source et dépôts de la documentation | [GitHub](https://github.com/Raphlmarc95/EXPERTPLUS) | Procédure ... | [Documentation sur Github](https://guides.github.com/activities/hello-world/) | |
- 
 Apres avoir apporté une modification quelconque  dans le projet 
 Aller dans le terminal git sur le projet tapez :
 
-  # pour ajouter les modification dans le depot local 
-  	git add *
-
-  # pour valide les modification dans le depot local
-  	git commit -m"message de mise a jour"
-
-  # pour partage le projet avec les autres developpeurs
-  # poussez le projet sur le web
-  	git push origin master
-
-  # Pour obtenir les modifications des autres developpeurs
-  	git pull
-
-  ## Note :
-  Il faut toujours tenir compte des mise a jour des collaborateurs avant de travailler sur le projet en local
-  c'est a dire faire un "git pull" avant de commencer.
+| Manipulations | Explications | 
+|:-----------|:------:|
+| git add * | Pour ajouter les modification dans le dépot local |  
+| git commit -m"message de mise a jour" | Pour valider les modification dans le dépot local |
+| | Pour partager le projet avec les autres développeurs |
+| git push origin master | Pousser le projet sur le web |
+| git pull | Pour obtenir les modifications des autres developpeurs |
+  	
+Note: _Il faut toujours tenir compte des mise a jour des collaborateurs avant de travailler sur le projet en local_
+  _c'est à dire faire un "git pull" avant de commencer_.
 
 
