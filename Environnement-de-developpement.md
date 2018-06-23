@@ -5,9 +5,7 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 |:-----------|:------:|:-------------------|:--------------------------|:----------------|:----------------------|:-------------|
 | GitHub | s/o | Gestionnaire de source et dépôts de la documentation | [GitHub](https://github.com/Raphlmarc95/EXPERTPLUS) | Procédure ... | [Documentation ici](https://guides.github.com/activities/hello-world/) | |
 | Waffle | s/o | Carnet de produit | [Waffle](https://waffle.io/Raphlmarc95/EXPERTPLUS) | |
-| Codeigniter | 3.3.7 | Pour mettre en place la partie Back-end |  [CodeIgniter](https://codeigniter.com/download) | Codeigniter est installé en cinq étapes: 
-
-|
+| Codeigniter | 3.3.7 | Pour mettre en place la partie Back-end |  [CodeIgniter](https://codeigniter.com/download) | Codeigniter est installé en cinq étapes: |
 | Foundation, v6 CSS + Node v9 | | Pour mettre en place la partie Font-end | [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup) |
 | Sublime Text | v3 | Utiliser a la place d'un IDE pour organiser les codes | [SublimeText v3](https://www.sublimetext.com/3) |
 | Microsoft Office  2010  (Word, Excel) | | Pour les traitements de textes |
