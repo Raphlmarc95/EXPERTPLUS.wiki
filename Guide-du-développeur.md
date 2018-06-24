@@ -1,13 +1,3 @@
-Bienvenue sur le Wiki de Biblioplus, une plateforme web pour favoriser la promotion des auteurs, des oeuvres et des évènements.
-Le guide du développeur s'adresse à n'importe quel nouveau membre de l'équipe afin qu'il y trouve toute l'information utile pour devenir rapidement autonome à faire évoluer l'application BiblioPlus. Ce guide comprend les sections suivantes:
-1. [Environnement de développement](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Environnement-de-developpement)
-1. [Procédure pour obtenir une copie du code](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Obtenir-le-code)
-1. [Procédure pour compiler l’exécutable](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Comment-compiler)
-1. [Environnements de déploiement](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Lieu-de-deploiment)
-1. [Procédure pour déployer l’exécutable](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Deploiement-executable)
-1. [L’architecture de l’application](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Architecture-application)
-
-
 ## Procédure de test de l'application web
 Le test en termes simples a pour mission de vérifier la présence de bogues potentiels dans l'application Web avant qu'elle soit exécutée en direct ou avant que le code ne soit déplacé dans l'environnement de production.
 Ainsi, pour s'assurer de la bonne marche de l'application web, ces principaux tests s'effectuent.
