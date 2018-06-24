@@ -8,7 +8,7 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 | Codeigniter | 3 | Pour mettre en place la partie Back-end |  [CodeIgniter](https://codeigniter.com/download) | Décompressez le paquet. Normalement, le fichier index.php sera à votre racine. Ouvrez le fichier **application / config / config.php** avec un éditeur de texte et définissez votre URL de base. Si vous avez l'intention d'utiliser le cryptage ou les sessions, définissez votre clé de cryptage. Si vous avez l'intention d'utiliser une base de données, ouvrez le fichier **application / config / database.php** avec un éditeur de texte et définissez les paramètres de votre base de données.
  | [Documentation sur CodeIgniter](https://www.codeigniter.com/docs) |
 | Node | 9 | Plateforme logicielle libre et événementielle en JavaScript orientée vers les applications réseau qui doivent pouvoir monter en charge. | [Node](https://nodejs.org/en/) | | [Documentation de Node](https://nodejs.org/en/docs/) |
-| Foundation | 6 | Pour mettre en place la partie Font-end | [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup) | Pour mettre en place la partie Front End. L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle. Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est la suivante: Installation avec FOUNDATION CLI. Après avoir sélectionné "Foundation for Sites", Foundation CLI vous demandera quel modèle vous souhaitez utiliser. |
+| Foundation | 6 | Pour mettre en place la partie Font-end | [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup) | Pour mettre en place la partie Front End. L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle. Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est la suivante: Installation avec FOUNDATION CLI. Après avoir sélectionné "Foundation for Sites", Foundation CLI vous demandera quel modèle vous souhaitez utiliser. Nous avons fa* it choix de: Modèle de base. Recommandé pour les débutants. Il comprend: Foundation for Sites préconfiguré. Compilation de Sass. Un outil pour convertir vos fichiers SASS / * SCSS en CSS.Fichier HTML d* e démarrage. Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!). Installer la base de données CLI:  **npm install --global foundation-cli # or sudo npm install --global foundation-cli.** Ensuite, utilisez pour créer un nouveau projet Foundation. foundation new Biblioplus. |
 | Sublime Text | 3 | Utiliser a la place d'un IDE pour organiser les codes | [SublimeText v3](https://www.sublimetext.com/3) | | [Documenttion sur Sublime Texte 3](https://www.sublimetext.com/support)
 | Microsoft Office  2010  (Word, Excel) | | Pour les traitements de textes |
 |Le Robert Correcteur | | (Plug-in Ms office) Logiciel de traitement de texte utiliser pour reviser, corriger et analyser les documents (orthographes, grammaires et expressions) | [Robert-correcteur](http://robert-correcteur.lerobert.com) | | [Documentation sur Le Robert Correcteur](http://robert-correcteur.lerobert.com/support.php) |
@@ -17,30 +17,6 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 
 
 
-
-
-
-
-## Foundation v6 CSS + Node v9 
-
-
-
-* D'abord, se rendre sur [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup).
-
-
-Nous avons fa* it choix de:
-* Modèle de base
- Recommandé pour les débutants.
- * Il comprend:
-* Foundation for Sites p* réconfiguré.
-* Compilat* ion de Sass.
-* Un outil pour convertir vos fichiers SASS / * SCSS en CSS.
-* Fichier HTML d* e démarrage.
-* Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!).
-*Installer la base de données CLI:
- npm install --global foundation-cli # or sudo npm install --global foundation-cli.
-* Ensuite, utilisez pour créer un nouveau projet Foundation.
-  foundation new Biblioplus.
 
 ## Sublime Text v3 
 Utiliser à la place d’un IDE pour organiser les codes.
