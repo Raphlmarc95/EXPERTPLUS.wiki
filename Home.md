@@ -4,4 +4,4 @@ Une Bibliothèque virtuelle permettant aux auteurs et lecteurs  d'éffectuer leu
 1. [Procédure pour obtenir une copie du code](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Procédure-pour-obtenir-une-copie-du-code).
 1. [Procédure pour compiler l’exécutable](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Procédure-pour-compiler-l’exécutable).
 1. [Environnements de déploiement](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Environnements-de-déploiement).
-1. [L’architecture de l’application]()
+1. [L’architecture de l’application](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/L’architecture-de-l’application).
