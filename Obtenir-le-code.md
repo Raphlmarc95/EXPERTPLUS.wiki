@@ -5,6 +5,7 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 * Une fois recue, accepter l'invitation.(Si toutefois la personne n'a pas de compte, il n'a qu'à suivre ces étapes mises en places par Biblioplus pour se faire aider à créer un compte dans l'[Environnement de Développement](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Environnement-de-developpement) dans la section **Procédure et paramètres d'installation**.
 * Maintenant, se rendre sur ce placement [Github code](https://github.com/Raphlmarc95/EXPERTPLUS).
 * Prendre le lien dans **clone or download** pour le cloner dans le consol github. (Avant, il faudrait télécharger le consol [github](https://desktop.github.com)).
+* Déposer le lien dans l'emplacement du consol à l'adresse suivant **File/Clone a repository/URL**.
 
 **Une fois le projet cloner**
 
