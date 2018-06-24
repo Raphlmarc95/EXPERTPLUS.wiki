@@ -9,8 +9,7 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
  | [Documentation sur CodeIgniter](https://www.codeigniter.com/docs) |
 | Node | 9 | Plateforme logicielle libre et événementielle en JavaScript orientée vers les applications réseau qui doivent pouvoir monter en charge. | [Node](https://nodejs.org/en/) | | [Documentation de Node](https://nodejs.org/en/docs/) |
 | Foundation | 6 | Pour mettre en place la partie Font-end | [Foundation](https://foundation.zurb.com/sites/docs/installation.html#manual-setup) | Pour mettre en place la partie Front End. L'interface de ligne de commande de Foundation Node peut installer les mêmes projets de modèle. Il y a plusieurs façons d'installer Foundation, celle que nous avons choisie est la suivante: Installation avec FOUNDATION CLI. Après avoir sélectionné "Foundation for Sites", Foundation CLI vous demandera quel modèle vous souhaitez utiliser. Nous avons fa* it choix de: Modèle de base. Recommandé pour les débutants. Il comprend: Foundation for Sites préconfiguré. Compilation de Sass. Un outil pour convertir vos fichiers SASS / * SCSS en CSS.Fichier HTML d* e démarrage. Un fichier de base pour vous aider à utiliser le composant Foundation de base (y compris la nouvelle grille XY!). Installer la base de données CLI:  **npm install --global foundation-cli # or sudo npm install --global foundation-cli.** Ensuite, utilisez pour créer un nouveau projet Foundation. foundation new Biblioplus. |
-| Sublime Text | 3 | Utiliser a la place d'un IDE pour organiser les codes | [SublimeText v3](https://www.sublimetext.com/3) | | [Documenttion sur Sublime Texte 3](https://www.sublimetext.com/support)
-| Microsoft Office  2010  (Word, Excel) | | Pour les traitements de textes |
+| Sublime Text | 3 | Utiliser a la place d'un IDE pour organiser les codes | [SublimeText v3](https://www.sublimetext.com/3) |Double-clique sur le fichier d'installation pour lancer Sublime Text. Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier. Après avoir spécifié le répertoire d'installation, on clique sur le bouton **Suivant** pour passer à l'étape suivante de l'installation. On laisse la case décochée, là où est mentionné **Select the additional tasks you would like setup to perform while installing Sublime Text3, then click Next.** et on clique sur **Suivant** pour passer à l'étape suivante du processus d'installation de Sublime Text. Sublime Texte  maintenant prêt à installer. On clique sur **Installer** pour commencer à installer Sublime Text 3 localement sur notre ordinateur. Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation. Sublime Text installé. | [Documenttion sur Sublime Texte 3](https://www.sublimetext.com/support) | Microsoft Office  2010  (Word, Excel) | | Pour les traitements de textes |
 |Le Robert Correcteur | | (Plug-in Ms office) Logiciel de traitement de texte utiliser pour reviser, corriger et analyser les documents (orthographes, grammaires et expressions) | [Robert-correcteur](http://robert-correcteur.lerobert.com) | | [Documentation sur Le Robert Correcteur](http://robert-correcteur.lerobert.com/support.php) |
 | Antidote | 9 | Logiciel de traitement de texte utiliser pour reviser,corriger et analyser les documents (orthographes,  grammaires et expressions) | [Antidote v9](https://www.antidote.info/fr/antidote) | Logiciel de traitement de texte utilisé pour réviser, corriger et analyser les documents (orthographe, grammaire et expression.)| [Documentation sur Antidote](https://www.antidote.info/fr/antidote) |
 
@@ -19,15 +18,14 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 
 
 ## Sublime Text v3 
-Utiliser à la place d’un IDE pour organiser les codes.
-* Télécharger le paquet d'installation du site de [SublimeText v3](https://www.sublimetext.com/3).
-* Double-clique sur le fichier d'installation pour lancer Sublime Text.
-* Clique sur **Suivant** pour passer à l'étape suivante de l'installation. À l'étape suivante, on pouvait choisir le répertoire dans lequel on veut installer le texte sublime. Le répertoire par défaut pour le texte sublime est le lecteur local C dont le choix a été fait. Toutefois, si on voulais que le texte sublime soit installé dans un répertoire différent, on pouvait spécifier le chemin du fichier dans le champ de saisie ou cliquer sur le navigateur de fichiers pour sélectionner le dossier.
-* Après avoir spécifié le répertoire d'installation, on clique sur le bouton **Suivant** pour passer à l'étape suivante de l'installation.
-* On laisse la case décochée, là où est mentionné **Select the additional tasks you would like setup to perform while installing Sublime Text3, then click Next.** et on clique sur **Suivant** pour passer à l'étape suivante du processus d'installation de Sublime Text.
-* Sublime Texte  maintenant prêt à installer. On clique sur **Installer** pour commencer à installer Sublime Text 3 localement sur notre ordinateur.
-* Selon la puissance de traitement et la mémoire de notre ordinateur, Sublime Text prend que quelques secondes à quelques minutes à installer. Une fois l'installation terminée, on clique sur le bouton **Terminer** pour fermer la fenêtre du programme d'installation.
-* Sublime Text installé.
+
+
+* 
+* 
+* 
+* * 
+* 
+* 
 
 ## Microsoft Office  2010  (Word, Excel)
 Pour les traitements de texte.
