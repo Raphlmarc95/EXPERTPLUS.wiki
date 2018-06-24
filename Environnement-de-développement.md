@@ -17,20 +17,10 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 
 
 
-## Sublime Text v3 
-
-
-* 
-* 
-* 
-* * 
-* 
-* 
 
 ## Microsoft Office  2010  (Word, Excel)
-Pour les traitements de texte.
 
-Il est à noter que MS-Word est un logiciel de MS-Office qui est un logiciel de suite bureautique que l'on doit installer pour trouver MS-Word. Pour installer MS-Office.
+
 * Double clique sur le setup MS-Office.
 * Clique sur **Continue** pour passer à l'étape suivante de l'installation.
 * Clique sur **Continue** pour l'amorçage à l'étape suivante de l'installation.
