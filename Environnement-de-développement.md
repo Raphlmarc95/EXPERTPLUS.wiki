@@ -11,34 +11,3 @@ Cette section donne toutes les informations pour qu'un nouveau membre de l'équi
 | Microsoft Office  2007  (Word, Excel) |s/0 |Pour les traitements de textes |  | Pour installer MS/Office, il suffit juste de faire doubble clique sur le setup, clique sur **continue** pour continuer l'installation et **continue** pour lancer l'amorcage.
 |Le Robert Correcteur | | (Plug-in Ms office) Logiciel de traitement de texte utiliser pour reviser, corriger et analyser les documents (orthographes, grammaires et expressions) | [Robert-correcteur](http://robert-correcteur.lerobert.com) | Ouvrez le dossier **LRC_Win**. Double-clique sur **LeRobertCorrecteur.exe** pour démarrer l’installation. Cliquer sur **Suivant** pour passer à l'étape suivante de l'installation. Double clique sur le setup MS-Office.  Cocher la case « J’accepte les termes du contrat de licence » et clique sur **Suivant**. Clique sur **Continue** pour passer à l'étape suivante de l'installation. Cliquer sur **Installer**. Cliquer sur **Installer**. Cliquer sur **Terminer**. Cliquer sur **OK**. Le Robert Correcteur est maintenant installé sur votre ordinateur, mais vous devez vous enregistrer pour pouvoir utiliser votre logiciel (même pour la version de démonstration). | [Documentation sur Le Robert Correcteur](http://robert-correcteur.lerobert.com/support.php).|
 | Antidote | 9 | Logiciel de traitement de texte utiliser pour reviser,corriger et analyser les documents (orthographes,  grammaires et expressions) | [Antidote v9](https://www.antidote.info/fr/antidote) | Double clique sur le setup d'installation du fichier(patienter pendant l'extraction des fichiers). Le logiciel peut toutefois demander de quitter tous les programmes en cours sur votre ordinateur. _Quitter pour la progession du téléchargement_. Cliquer sur **Suivant**. Lire la convention de licence régissant l'utilisation du logiciel, puis cochez la case **j'accepte cette convention de licence**. Cliquer sur **Suivant**. Cliquer sur **Installer** pour lancer l'installation (patienter pendant que l'amorçage s'effectue). Lorsque l'installation des connecteurs est terminée, cliquez sur **Quitter**. | [Documentation sur Antidote](https://www.antidote.info/fr/antidote) |
-
-
-
-
-
-
-## Microsoft Office  2010  (Word, Excel)
-
-
-* 
-* 
-* Clique sur **Continue** pour l'amorçage à l'étape suivante de l'installation.
-* MS-Office installé.
-
-
-## Waffle et GitHub
-Waffle est une solution de gestion de projet légère pour les dépôts GitHub. La source d'enregistrement de Waffle est GitHub. GitHub Problèmes et relations publiques se transforment en cartes sur un tableau, ce qui facilite la planification, l'organisation et le suivi du travail que l'on a à effectuer dans un ou plusieurs référentiels. Dans ce cas, nous n'auront pas a faire de l'installation. Nous aurons juste à créer des comptes pour que nous puissions collaborer sur le projet (voir note plus bas).
-
-* Créer un compte GitHub
-   - Allez sur [GitHub](https://github.com) et cliquez sur s'inscrire pour commencer. 
-(les étapes qui suivent sont inadéquates... à tester et corriger)
-* [Étape 2: Connectez-vous à Waffle.io ].
-   - Allez sur [waffle](https://waffle.io).
-Accédez à Waffle.io et cliquez sur "S'inscrire" ou "Commencer".
-
-* Choix pour d'un référentiel public.
-Ainsi, on peut créer un nouveau projet.
-* On clique sur "Créer un projet" pour créer un nouveau tableau gaufré ou ajouter un nouveau dépôt dans GitHub.
-* Ensuite, on sélectionne le compte pour lequel on souhaite créer un tableau à l'aide du menu déroulant à gauche.
-* Une fois que le référentiel apparait, et que l'on veut transformer en une gaufre, on clique sur le** titre** puis sur **Continuer**.
-. Le projet sera créé et tous les problèmes(issues) ouverts et les demandes d'extraction seront importés.
