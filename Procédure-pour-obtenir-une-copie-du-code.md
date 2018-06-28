@@ -1,5 +1,4 @@
-# Les étapes à suivre pour obtenir une copie du codes
-Cette section est dédiée à toute personne destinée à participer(contribuer) à l'évolution de l'application web Biblioplus.
+Cette section est dédiée à toute personne destinée à participer(contribuer) à l'évolution de l'application web Biblioplus. Elle doit suivre ces principaux étapes si elle veut obtenir une copie du code.
 
 * Attendre que l'administrateur envoie un mail d'invitaion à collaborer sur le projet à partir de waffle.io.
 * Une fois recue, accepter l'invitation.(Si toutefois la personne n'a pas de compte, il n'a qu'à suivre ces étapes mises en places par Biblioplus pour se faire aider à créer un compte dans l'[Environnement de Développement](https://github.com/Raphlmarc95/EXPERTPLUS/wiki/Environnement-de-developpement) dans la section **Procédure et paramètres d'installation**.
