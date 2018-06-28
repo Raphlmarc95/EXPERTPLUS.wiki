@@ -1,4 +1,3 @@
-# Environnement de développement
 Cette section donne toutes les informations pour qu'un nouveau membre de l'équipe installe l'ensemble des outils et plug-ins requis.
 
 | Outil | Version | Usage | Téléchargement ou emplacement | Procédure et paramètres d'installation | Documentation générique sur l'outil | Autres informations pertinentes |
