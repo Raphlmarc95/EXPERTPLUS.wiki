@@ -7,14 +7,6 @@ Cette section est dédiée à toute personne destinée à participer(contribuer)
 * Prendre le lien dans **clone or download** pour le cloner dans le consol github. (Avant, il faudrait télécharger le consol [github](https://desktop.github.com)).
 * Déposer le lien dans l'emplacement du consol à l'adresse suivant **File/Clone a repository/URL**.
 
-**Une fois le projet cloner**
-
-1. Créer une base de donnée appeller biblioplus.
-1. Dans phpmyadmin importer le fichier biblioplus.sql dans la base de donnée biblioplus.
-1. Allez dans le dossier app/config puis editer le fichier database.php
-	 * _Modifier le password, le username et le database_.
-1. Dans votre navigateur tapez http://localhost/gitbiblioplus/public_html/ 
- 
 Aller dans le terminal git sur le projet tapez :
 
 | Manipulations | Explications | 
