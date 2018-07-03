@@ -1,1 +1,1 @@
--------------------
+Cette rubrique décrit un scénario de déploiement d'application web pour développer Biblioplus. L'outil en question est wampserver, il est tout aussi un environnements de test pour notre application. Ici est décrit les tâches que l'on a effectuer pour déployer le projet.
